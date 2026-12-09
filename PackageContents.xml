@@ -29,17 +29,5 @@
 			ModuleName="./Contents/Plugin/Cab.dll"
 		/>
 
-		<ComponentEntry 
-			AppName="CadStandard"
-			Version="1.0.0"
-			ModuleName="./Contents/Plugin/CadStandard.dll"
-		/>
-
-				<ComponentEntry 
-			AppName="ToolPalette"
-			Version="1.0.0"
-			ModuleName="./Contents/Plugin/ToolPalette.dll"
-		/>
-
 	</Components>
 </ApplicationPackage>
